@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stronsia's Shop</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .container {
+            background: white;
+            border-radius: 15px;
+            padding: 50px 40px;
+            text-align: center;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+            max-width: 600px;
+        }
+        
+        h1 {
+            color: #333;
+            font-size: 2.5em;
+            margin-bottom: 15px;
+        }
+        
+        .subtitle {
+            color: #666;
+            font-size: 1.1em;
+            margin-bottom: 30px;
+        }
+        
+        .items-list {
+            background: #f5f5f5;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            text-align: left;
+        }
+        
+        .items-list h2 {
+            color: #333;
+            font-size: 1.3em;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+        
+        .items-list ul {
+            list-style: none;
+        }
+        
+        .items-list li {
+            color: #555;
+            padding: 10px 0;
+            font-size: 1.05em;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        .items-list li:last-child {
+            border-bottom: none;
+        }
+        
+        .items-list li:before {
+            content: "✨ ";
+            color: #667eea;
+            font-weight: bold;
+            margin-right: 8px;
+        }
+        
+        .cta-button {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 18px 40px;
+            font-size: 1.1em;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 30px rgba(102, 126, 234, 0.6);
+        }
+        
+        .footer {
+            color: #999;
+            font-size: 0.9em;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🛍️ Stronsia</h1>
+        <p class="subtitle">Your destination for unique gaming items!</p>
+        
+        <div class="items-list">
+            <h2>What I Sell</h2>
+            <ul>
+                <li>Animal Crossing Items & Collections</li>
+                <li>Disney Dreamlight Valley Products</li>
+            </ul>
+        </div>
+        
+        <p style="color: #666; margin-bottom: 25px;">Browse my Gameflip shop for exclusive items and great deals!</p>
+        
+        <a href="https://gameflip.com/profile/us-east-1:937e0262-1387-413a-83e7-8349b3ab2d27/stronsia-read-bio-/listings?page=1&start=0&kind=item%2Cgig&status=onsale" class="cta-button">Visit My Shop on Gameflip</a>
+        
+        <div class="footer">
+            <p>Made with 💜 by Stronsia</p>
+        </div>
+    </div>
+</body>
+</html>
